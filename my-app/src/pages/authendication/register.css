@@ -1,0 +1,247 @@
+.register-container{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #e8f8ff,
+        #eee7ff
+    );
+
+}
+
+
+
+.register-card{
+
+
+    width:390px;
+
+    padding:35px;
+
+    background:white;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,0.15);
+
+    animation:appear 0.7s ease;
+
+}
+
+
+
+.register-icon{
+
+    font-size:55px;
+
+    margin-bottom:10px;
+
+}
+
+
+
+h1{
+
+    color:#5965d8;
+
+    margin-bottom:5px;
+
+}
+
+
+
+p{
+
+    color:#777;
+
+    margin-bottom:25px;
+
+}
+
+
+
+form{
+
+    text-align:left;
+
+}
+
+
+
+.input-box{
+
+    margin-bottom:15px;
+
+}
+
+
+
+label{
+
+    display:block;
+
+    font-weight:600;
+
+    color:#444;
+
+    margin-bottom:6px;
+
+}
+
+
+
+input,
+select{
+
+
+    width:100%;
+
+    padding:12px;
+
+    border-radius:12px;
+
+    border:1px solid #ddd;
+
+    outline:none;
+
+    background:#fafaff;
+
+}
+
+
+
+input:focus,
+select:focus{
+
+    border-color:#8b7cff;
+
+}
+
+
+
+
+
+.check{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    margin-top:15px;
+
+    font-size:14px;
+
+    color:#666;
+
+}
+
+
+
+.check input{
+
+    width:auto;
+
+}
+
+
+
+
+
+button{
+
+
+    width:100%;
+
+    margin-top:25px;
+
+    padding:13px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#8b7cff;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+
+
+button:hover{
+
+    background:#6c5ce7;
+
+    transform:translateY(-2px);
+
+}
+
+
+
+
+
+.login-link{
+
+    margin-top:20px;
+
+    color:#666;
+
+}
+
+
+
+.login-link a{
+
+    color:#8b7cff;
+
+    font-weight:bold;
+
+    margin-left:5px;
+
+}
+
+
+
+
+
+@keyframes appear{
+
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+}
