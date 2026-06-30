@@ -1,43 +1,78 @@
-const ReceptionDashboard =()=>{
+import {
+  FaHospital,
+  FaUserPlus,
+  FaCalendarCheck,
+  FaUsers,
+  FaSignOutAlt
+} from "react-icons/fa";
+import "./reception.css";
+const ReceptionDashboard = () => {
+  return (
+    <div className="reception-container">
+      <div className="reception-card">
+        <div className="reception-logo">
+          <FaHospital />
+        </div>
+        <h1>Reception Dashboard</h1>
+        <p>HealthCare Appointment System</p>
+        <div className="reception-options">
 
 
-return (
+          <div className="option-card">
 
-<div>
+            <FaCalendarCheck />
 
+            <h3>Today's Booking</h3>
 
-<h1>
-💙 Reception Dashboard
-</h1>
+            <p>20 Appointments</p>
 
-
-<div>
-
-📅 Today's Bookings
-
-</div>
+          </div>
 
 
-<div>
-
-👥 Patient Queue
-
-</div>
 
 
-<div>
+          <div className="option-card">
 
-📝 Registration
+            <FaUsers />
 
-</div>
+            <h3>Patient Queue</h3>
 
+            <p>15 Patients</p>
 
-</div>
-
-)
-
-
-}
+          </div>
 
 
+
+
+          <div className="option-card">
+
+            <FaUserPlus />
+
+            <h3>Registration</h3>
+
+            <p>Add New Patient</p>
+
+          </div>
+
+
+        </div>
+
+
+
+        <button className="logout">
+
+          <FaSignOutAlt />
+
+          Logout
+
+        </button>
+
+
+
+      </div>
+
+
+    </div>
+  );
+};
 export default ReceptionDashboard;

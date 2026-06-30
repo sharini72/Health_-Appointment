@@ -7,6 +7,7 @@ import Dashboard from "./pages/authendication/dashboard/mainDashboard";
 import PatientDashboard from "./pages/authendication/dashboard/patient";
 import DoctorDashboard from "./pages/authendication/dashboard/doctor";
 import AdminDashboard from "./pages/authendication/dashboard/admin";
+import ReceptionDashboard from "./pages/authendication/dashboard/reception"
 
 
 
@@ -53,60 +54,12 @@ function App() {
 
         />
 
-
-
-
-
-
-
-        {/* 404 */}
-
-
         <Route
-
-          path="*"
-
-          element={
-
-
-            <div className="error-page">
-
-
-              <h1>
-                404 😢
-              </h1>
-
-
-              <h2>
-                Page Not Found
-              </h2>
-
-
-              <p>
-                The page you are looking for doesn't exist.
-              </p>
-
-
-            </div>
-
-
-          }
-
-        />
-
-
-
+         path="/reception"
+         element={<ReceptionDashboard/>}
+         />
       </Routes>
-
-
-
     </BrowserRouter>
-
-
   );
-
 }
-
-
-
 export default App;

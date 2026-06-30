@@ -1,49 +1,60 @@
+/* Admin Dashboard */
+
 .admin-dashboard{
 
+    min-height:100vh;
 
-min-height:100vh;
+    padding:40px;
 
-padding:35px;
-
-background:
-linear-gradient(
-135deg,
-#eaf8ff,
-#f4eaff
-);
-
-font-family:"Segoe UI",sans-serif;
+    background:linear-gradient(
+        135deg,
+        #e0f2fe,
+        #fce7f3
+    );
 
 }
 
 
 
+/* Header */
 
 .admin-header{
 
+    background:white;
 
-background:white;
+    padding:30px;
 
-padding:25px;
+    border-radius:25px;
 
-border-radius:25px;
+    display:flex;
 
-display:flex;
+    justify-content:space-between;
 
-justify-content:space-between;
+    align-items:center;
 
-align-items:center;
-
-box-shadow:0 10px 25px rgba(0,0,0,.1);
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
 
 }
-
 
 
 
 .admin-header h1{
 
-color:#667eea;
+    color:#4c1d95;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+
+
+.admin-header h1 svg{
+
+    color:#7c3aed;
 
 }
 
@@ -51,46 +62,62 @@ color:#667eea;
 
 .admin-header p{
 
-color:#777;
+    color:#777;
 
 }
+
 
 
 
 
 .admin-profile{
 
+    background:#ede9fe;
 
-background:#eeeaff;
+    padding:15px 20px;
 
-padding:15px 25px;
+    border-radius:15px;
 
-border-radius:20px;
+    color:#4c1d95;
 
-color:#667eea;
+    font-weight:bold;
 
-font-weight:bold;
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
 
 }
 
 
 
+.admin-profile svg{
+
+    font-size:25px;
+
+}
+
+
+
+
+
+
+
+/* Cards */
 
 
 .admin-cards{
 
+    margin-top:35px;
 
-display:grid;
+    display:flex;
 
-grid-template-columns:repeat(3,1fr);
+    gap:25px;
 
-gap:25px;
-
-margin-top:30px;
-
+    flex-wrap:wrap;
 
 }
-
 
 
 
@@ -98,40 +125,41 @@ margin-top:30px;
 .admin-card{
 
 
-background:white;
+    flex:1;
 
-padding:30px;
+    min-width:220px;
 
-border-radius:25px;
+    background:white;
 
-text-align:center;
+    padding:30px;
 
-box-shadow:0 10px 25px rgba(0,0,0,.1);
+    border-radius:25px;
 
-transition:.3s;
+    text-align:center;
 
+    box-shadow:0 10px 20px rgba(0,0,0,0.12);
+
+    transition:0.3s;
 
 }
-
 
 
 
 
 .admin-card:hover{
 
-transform:translateY(-8px);
+    transform:translateY(-8px);
 
 }
 
 
 
 
+.admin-icon{
 
-.admin-card span{
+    font-size:45px;
 
-
-font-size:45px;
-
+    color:#7c3aed;
 
 }
 
@@ -140,7 +168,7 @@ font-size:45px;
 
 .admin-card h3{
 
-color:#555;
+    color:#555;
 
 }
 
@@ -148,20 +176,17 @@ color:#555;
 
 .admin-card h2{
 
+    color:#4c1d95;
 
-font-size:40px;
-
-color:#667eea;
-
+    font-size:35px;
 
 }
-
 
 
 
 .admin-card p{
 
-color:#888;
+    color:#777;
 
 }
 
@@ -169,23 +194,23 @@ color:#888;
 
 
 
+
+
+
+/* Content */
 
 
 .admin-content{
 
+    margin-top:35px;
 
-display:grid;
+    display:grid;
 
-grid-template-columns:2fr 1fr;
+    grid-template-columns:2fr 1fr;
 
-gap:25px;
-
-margin-top:35px;
-
+    gap:25px;
 
 }
-
-
 
 
 
@@ -194,17 +219,15 @@ margin-top:35px;
 .quick-box{
 
 
-background:white;
+    background:white;
 
-padding:30px;
+    padding:30px;
 
-border-radius:25px;
+    border-radius:25px;
 
-box-shadow:0 10px 25px rgba(0,0,0,.1);
-
+    box-shadow:0 10px 20px rgba(0,0,0,0.12);
 
 }
-
 
 
 
@@ -212,9 +235,16 @@ box-shadow:0 10px 25px rgba(0,0,0,.1);
 .report-box h2,
 .quick-box h2{
 
-color:#667eea;
+    color:#4c1d95;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
 
 }
+
 
 
 
@@ -222,16 +252,15 @@ color:#667eea;
 .report{
 
 
-background:#f5f3ff;
+    background:#f8fafc;
 
-margin-top:15px;
+    margin-top:15px;
 
-padding:15px;
+    padding:15px;
 
-border-radius:15px;
+    border-radius:15px;
 
-color:#555;
-
+    color:#555;
 
 }
 
@@ -239,39 +268,57 @@ color:#555;
 
 
 
+
+
+
+/* Buttons */
 
 
 .quick-box button{
 
 
-width:100%;
+    width:100%;
 
-margin-top:15px;
+    margin:12px 0;
 
-padding:13px;
+    padding:14px;
 
-border:none;
 
-border-radius:15px;
+    border:none;
 
-background:#667eea;
+    border-radius:12px;
 
-color:white;
 
-cursor:pointer;
+    background:#7c3aed;
 
+    color:white;
+
+
+    font-size:15px;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+
+    cursor:pointer;
 
 }
+
 
 
 
 .quick-box button:hover{
 
-
-background:#4f5bd5;
-
+    background:#6d28d9;
 
 }
+
 
 
 
@@ -282,20 +329,25 @@ background:#4f5bd5;
 @media(max-width:800px){
 
 
-.admin-cards,
-.admin-content{
+.admin-header{
 
-grid-template-columns:1fr;
+    flex-direction:column;
+
+    gap:20px;
 
 }
 
 
+.admin-content{
 
-.admin-header{
+    grid-template-columns:1fr;
 
-flex-direction:column;
+}
 
-gap:15px;
+
+.admin-cards{
+
+    flex-direction:column;
 
 }
 

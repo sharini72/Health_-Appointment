@@ -1,0 +1,206 @@
+/* Reception Dashboard */
+
+.reception-container {
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #e0f2fe,
+        #fce7f3
+    );
+
+    padding: 20px;
+
+}
+
+
+/* Main Card */
+
+.reception-card {
+
+    width: 850px;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+
+}
+
+
+
+/* Logo */
+
+.reception-logo {
+
+    width: 90px;
+    height: 90px;
+
+    margin: auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: #ede9fe;
+
+}
+
+
+
+.reception-logo svg {
+
+    font-size: 50px;
+
+    color: #7c3aed;
+
+}
+
+
+
+
+h1 {
+
+    color: #4c1d95;
+
+    margin-top: 20px;
+
+}
+
+
+
+p {
+
+    color: #666;
+
+}
+
+
+
+/* Cards */
+
+.reception-options {
+
+    margin-top: 35px;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+
+}
+
+
+
+.option-card {
+
+    width: 210px;
+
+    padding: 25px;
+
+    background: #f8fafc;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+
+}
+
+
+
+.option-card:hover {
+
+    transform: translateY(-8px);
+
+}
+
+
+
+.option-card svg {
+
+    font-size: 40px;
+
+    color: #7c3aed;
+
+}
+
+
+
+.option-card h3 {
+
+    color: #444;
+
+}
+
+
+
+.option-card p {
+
+    color: #777;
+
+}
+
+
+
+
+/* Logout Button */
+
+.logout {
+
+    margin-top: 35px;
+
+    width: 160px;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #7c3aed;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 8px;
+
+
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+
+
+.logout:hover {
+
+    background: #6d28d9;
+
+}

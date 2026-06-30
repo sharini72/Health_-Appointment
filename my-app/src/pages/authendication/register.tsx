@@ -1,264 +1,84 @@
 import { useState, type FormEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import {FaUser,FaEnvelope,FaLock,FaPhone,FaUserPlus,FaHospital} from "react-icons/fa";
+
 import "./register.css";
 
-
 const Register = () => {
-
-
   const navigate = useNavigate();
-
-
-  const [name,setName] = useState("");
-  const [email,setEmail] = useState("");
-  const [password,setPassword] = useState("");
-  const [role,setRole] = useState("");
-
-
-
-  const handleSubmit = (e:FormEvent<HTMLFormElement>) => {
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [phone, setPhone] = useState("");
+  const [password, setPassword] = useState("");
+  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
 
     e.preventDefault();
-
 
     if(
       name === "" ||
       email === "" ||
-      password === "" ||
-      role === ""
+      phone === "" ||
+      password === ""
     ){
 
-      alert("Please complete all details 🏥");
-
+      alert("Please fill all fields");
       return;
-
     }
-
-
-
-    alert("Welcome to HealthCare Family 💙");
-
-
+    alert("Registration Successful 🏥");
     navigate("/dashboard");
-
-
   };
-
-
-
-
   return (
-
-
     <div className="register-container">
-
-
-
       <div className="register-card">
-
-
-
-        <div className="register-icon">
-
-          🏥
-
+        <div className="logo">
+          <FaHospital />
         </div>
-
-
-
-        <h1>
-          HealthCare
-        </h1>
-
-
-
-        <p>
-          Appointment Management System
-        </p>
-
-
-
-
+        <h1>HealthCare</h1>
+        <p>Create your account</p>
         <form onSubmit={handleSubmit}>
-
-
+          <label> Name</label>
           <div className="input-box">
-
-            <label>
-              Full Name
-            </label>
-
+            <FaUser className="icon"/>
             <input
-
               type="text"
-
-              placeholder="Enter your full name"
-
+              placeholder="Enter your name"
               value={name}
-
               onChange={(e)=>setName(e.target.value)}
-
             />
-
           </div>
-
-
-
-
-
+          <label>Email</label>
           <div className="input-box">
-
-            <label>
-              Email
-            </label>
-
-
-            <input
-
-              type="email"
-
-              placeholder="Enter your email"
-
-              value={email}
-
-              onChange={(e)=>setEmail(e.target.value)}
-
+            <FaEnvelope className="icon"/>
+            <input type="email" placeholder="Enter your email" value={email} onChange={(e)=>setEmail(e.target.value)}
             />
-
           </div>
-
-
-
-
-
+          <label>Phone</label>
           <div className="input-box">
-
-
-            <label>
-              Password
-            </label>
-
-
+            <FaPhone className="icon"/>
             <input
-
+              type="text"
+              placeholder="Enter phone number"
+              value={phone}
+              onChange={(e)=>setPhone(e.target.value)}
+            />
+          </div>
+          <label>Password</label>
+          <div className="input-box">
+            <FaLock className="icon"/>
+            <input
               type="password"
-
               placeholder="Create password"
-
               value={password}
-
               onChange={(e)=>setPassword(e.target.value)}
-
             />
-
           </div>
-
-
-
-
-
-
-          <div className="input-box">
-
-
-            <label>
-              Account Type
-            </label>
-
-
-            <select
-
-              value={role}
-
-              onChange={(e)=>setRole(e.target.value)}
-
-            >
-
-              <option value="">
-                Choose role
-              </option>
-
-
-              <option value="Patient">
-                Patient
-              </option>
-
-
-              <option value="Doctor">
-                Doctor
-              </option>
-
-
-            </select>
-
-
-          </div>
-
-
-
-
-
-          <div className="check">
-
-
-            <input type="checkbox"/>
-
-
-            <span>
-              I agree to Terms & Conditions
-            </span>
-
-
-          </div>
-
-
-
-
-
-
           <button type="submit">
-
-            Create Account ✨
-
-          </button>
-
-
-
-
-        </form>
-
-
-
-
-
-        <div className="login-link">
-
-
-          Already registered?
-
-
-          <Link to="/">
-
-            Login
-
-          </Link>
-
-
+            <FaUserPlus /> Register </button>
+            </form>
+            <div className="login-link">Already have an account? <Link to="/login">Login</Link>
         </div>
-
-
-
       </div>
-
-
-
     </div>
-
-
   );
-
 };
-
-
-
 export default Register;
